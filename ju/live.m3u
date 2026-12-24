@@ -908,7 +908,7 @@ http://cdn5.163189.xyz/163189/fhzw
 #EXTINF:-1 group-title="港澳台",凤凰中文
 https://cdn.qd.je/163189.php?id=fhzw
 #EXTINF:-1 group-title="港澳台",凤凰中文
-http://r.jdshipin.com/cCCzW
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzw
 #EXTINF:-1 group-title="港澳台",凤凰中文
 http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 #EXTINF:-1 group-title="港澳台",凤凰中文
@@ -958,6 +958,8 @@ http://cdn3.indevs.in/stream/live/tvbxh/
 #EXTINF:-1 group-title="港澳台",TVB星河
 https://cdn6.cc.cd/163189/tvbxh
 #EXTINF:-1 group-title="港澳台",TVB星河
+http://php.jdshipin.com/TVOD/iptv.php?id=tvbxh
+#EXTINF:-1 group-title="港澳台",TVB星河
 https://cdn.qd.je/163189.php?id=tvbxh
 #EXTINF:-1 group-title="港澳台",TVB星河
 http://112.92.129.96:9898/hls/122/index.m3u8
@@ -976,7 +978,13 @@ http://r.jdshipin.com/GeWKr
 #EXTINF:-1 group-title="港澳台",TVB翡翠台
 http://r.jdshipin.com/qClQf
 #EXTINF:-1 group-title="港澳台",TVB翡翠台
-http://r.jdshipin.com/qrfbg
+https://cdn3.indevs.in/stream/live/hlt/
+#EXTINF:-1 group-title="港澳台",TVB翡翠台
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+#EXTINF:-1 group-title="港澳台",TVB翡翠台
+https://cdn6.cc.cd/163189/fct
+#EXTINF:-1 group-title="港澳台",TVB翡翠台
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct
 #EXTINF:-1 group-title="港澳台",TVB翡翠台
 http://php.jdshipin.com/TVOD/iptv.php?id=fct4
 #EXTINF:-1 group-title="港澳台",TVB翡翠台
@@ -985,6 +993,10 @@ http://php.jdshipin.com/TVOD/iptv.php?id=fct3
 https://cdn.qd.je/163189.php?id=fct
 #EXTINF:-1 group-title="港澳台",TVB翡翠台
 https://cdn3.indevs.in/stream/tvb/fct/
+#EXTINF:-1 group-title="港澳台",TVB翡翠台
+http://php.jdshipin.com/TVOD/iptv.php?id=fct
+#EXTINF:-1 group-title="港澳台",TVB经典台
+https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 #EXTINF:-1 group-title="港澳台",TVBS
 http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="港澳台",TVBS
@@ -993,6 +1005,8 @@ http://50.7.38.210:8072/tvbs/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsu
 http://4gtv.cnlive.club/channel/n1ea96b20/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="港澳台",TVBS新闻台
 http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS新闻台
+https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 #EXTINF:-1 group-title="港澳台",TVBS新闻台
 http://61.221.215.25:8800/hls/9/index.m3u8
 #EXTINF:-1 group-title="港澳台",TVBS亚洲
@@ -1020,11 +1034,15 @@ https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 #EXTINF:-1 group-title="港澳台",无线新闻
 https://cdn6.cc.cd/163189/wxxwt
 #EXTINF:-1 group-title="港澳台",无线新闻
-http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
+http://r.jdshipin.com/CkuBd
+#EXTINF:-1 group-title="港澳台",无线新闻
+https://cdn.qd.je/163189.php?id=wxxw
 #EXTINF:-1 group-title="港澳台",无线新闻
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
 #EXTINF:-1 group-title="港澳台",八大第一台
 https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
+#EXTINF:-1 group-title="港澳台",八大综合台
+https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 #EXTINF:-1 group-title="港澳台",三立新闻台
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
 #EXTINF:-1 group-title="港澳台",三立综合台
@@ -1065,8 +1083,6 @@ https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
 http://183.239.108.37:1698/hls/133/index.m3u8
 #EXTINF:-1 group-title="港澳台",民视台湾台
 http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
-#EXTINF:-1 group-title="港澳台",民视台湾台
-https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
 #EXTINF:-1 group-title="港澳台",民视新闻台
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
 #EXTINF:-1 group-title="港澳台",民视新闻台
@@ -1103,6 +1119,10 @@ https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="港澳台",东森洋片台
 https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+#EXTINF:-1 group-title="港澳台",东森洋片台
+http://45.192.97.170:8880/play/153416.m3u8
+#EXTINF:-1 group-title="港澳台",东森综合台
+https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 #EXTINF:-1 group-title="港澳台",东森综合台
 http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 group-title="港澳台",东森财经新闻台
@@ -1117,6 +1137,8 @@ http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8
 #EXTINF:-1 group-title="港澳台",华视
 http://4gtv.cnlive.club/channel/n721fc25a/index.m3u8?q=1782639885837
+#EXTINF:-1 group-title="港澳台",华视
+https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
 #EXTINF:-1 group-title="港澳台",华视新闻
 http://4gtv.cnlive.club/channel/n692bc32c/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="港澳台",华视新闻
@@ -1147,5 +1169,7 @@ http://4gtv.cnlive.club/channel/3fae463b/index.m3u8?q=1782639885837
 https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 #EXTINF:-1 group-title="港澳台",台视
 http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
+#EXTINF:-1 group-title="港澳台",台视
+https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
 #EXTINF:-1 group-title="港澳台",台视新闻台
 http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
